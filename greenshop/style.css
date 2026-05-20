@@ -1,0 +1,157 @@
+
+.container{
+  width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+
+.container{
+    display: flex;
+    justify-content: space-between;
+}
+
+.mainSlides{
+    display: flex;
+    gap:50px;
+}
+
+.leftH{
+  
+    display: flex;
+    gap: 30px;
+}
+
+
+.btnGreen{
+
+    display: flex;
+    border: none;
+    background-color: rgb(44, 167, 87);
+    padding: 12px 24px;
+    align-items: center;
+    gap: 4px;
+    border-radius: 6px;
+    color: white
+}
+
+
+.section1{
+
+    padding-top: 50px;
+    display: flex;
+    max-width: 1200px;
+    justify-content: space-between;
+    margin: 0 auto;
+    padding: 0 20px;
+    background-color: rgb(248, 252, 255);
+}
+
+
+.section1_left{
+padding-top: 30px;
+    h1{
+        font-family: Cera Pro;
+font-weight: 900;
+font-size: 70px;
+leading-trim: NONE;
+line-height: 70px;
+letter-spacing: 0%;
+text-transform: uppercase;
+    }
+
+    span{
+        font-family: Cera Pro;
+font-weight: 900;
+font-size: 70px;
+leading-trim: NONE;
+line-height: 70px;
+letter-spacing: 0%;
+text-transform: uppercase;
+    }
+
+    p{
+        margin-top: -15px;
+        font-family: Cera Pro;
+font-weight: 400;
+font-size: 14px;
+leading-trim: NONE;
+line-height: 24px;
+letter-spacing: 0%;
+color: rgb(167, 146, 118);
+    }
+}
+
+
+
+
+
+
+
+.mainsec2{
+  width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.sec2LeftLinks {
+  max-width: 300px;
+  width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    
+    background-color: rgb(248, 252, 255);
+
+}
+
+.MAINRIGHT{
+    width: 900px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.topLinks{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.secRightLinks{
+    display: flex;
+    gap: 35px;
+}
+
+.CARDS{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card{
+    width: 250px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
