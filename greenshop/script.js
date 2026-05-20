@@ -120,6 +120,7 @@ function section2() {
     h3.className = "Categories"
     h3.textContent = "Categories"
 
+    // hello
 
     const a1 = document.createElement("a")
     a1.textContent = "House Plants"
